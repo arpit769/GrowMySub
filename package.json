@@ -1,0 +1,42 @@
+{
+  "name": "growmysub",
+  "version": "2.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "lint": "eslint .",
+    "test:browser": "node tests/browser.mjs",
+    "test:seo": "node tests/seo.mjs",
+    "illustrate": "node --import tsx scripts/illustrate.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@fontsource-variable/dm-sans": "^6.0.1",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "axe-core": "^4.14.1",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.18",
+    "typescript": "^5.9.3"
+  }
+}

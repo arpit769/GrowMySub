@@ -1,0 +1,338 @@
+{
+  "how-to-grow-a-subreddit": {
+    "scene": "garden",
+    "subject": "Sprout",
+    "detail": "Sun",
+    "alt": "A new sprout reaching the sun over a row of hills"
+  },
+  "get-more-subreddit-members": {
+    "scene": "cards",
+    "subject": "UserRoundPlus",
+    "detail": "DoorOpen",
+    "alt": "A new member joining a stack of community profiles"
+  },
+  "promote-your-subreddit": {
+    "scene": "rays",
+    "subject": "Megaphone",
+    "detail": "MapPin",
+    "alt": "A megaphone and location pin sending out a local announcement"
+  },
+  "subreddit-post-ideas": {
+    "scene": "notes",
+    "subject": "Lightbulb",
+    "detail": "Pencil",
+    "alt": "A light bulb on an open spiral pad with a pencil"
+  },
+  "subreddit-growth-metrics": {
+    "scene": "chart",
+    "subject": "ChartNoAxesCombined",
+    "detail": "Users",
+    "alt": "A rising line and a group of community members"
+  },
+  "moderate-a-growing-subreddit": {
+    "scene": "seal",
+    "subject": "ShieldCheck",
+    "detail": "MessageSquare",
+    "alt": "A check-marked shield protecting a conversation"
+  },
+  "choose-subreddit-niche": {
+    "scene": "map",
+    "subject": "Target",
+    "detail": "Compass",
+    "alt": "A target and compass on a winding route"
+  },
+  "subreddit-name": {
+    "scene": "window",
+    "subject": "AtSign",
+    "detail": "PencilLine",
+    "alt": "An at sign and pencil in a community name field"
+  },
+  "subreddit-description": {
+    "scene": "notes",
+    "subject": "TextAlignStart",
+    "detail": "FilePenLine",
+    "alt": "A page of text and a pen for a community description"
+  },
+  "public-or-restricted-subreddit": {
+    "scene": "seal",
+    "subject": "DoorOpen",
+    "detail": "LockKeyhole",
+    "alt": "An open doorway and a padlock for membership access"
+  },
+  "first-100-subreddit-members": {
+    "scene": "garden",
+    "subject": "UsersRound",
+    "detail": "Flag",
+    "alt": "A group of people and a flag marking a membership goal"
+  },
+  "subreddit-welcome-post": {
+    "scene": "chat",
+    "subject": "MailOpen",
+    "detail": "Smile",
+    "alt": "An open envelope and a smiling reply"
+  },
+  "reddit-community-guide": {
+    "scene": "map",
+    "subject": "Signpost",
+    "detail": "BookOpen",
+    "alt": "A signpost and open guidebook along a route"
+  },
+  "subreddit-post-flair": {
+    "scene": "cards",
+    "subject": "Tags",
+    "detail": "ListFilter",
+    "alt": "Tags and a filter organizing a stack of posts"
+  },
+  "subreddit-wiki": {
+    "scene": "window",
+    "subject": "BookOpenText",
+    "detail": "Bookmark",
+    "alt": "A bookmarked guidebook in a browser"
+  },
+  "subreddit-sidebar": {
+    "scene": "notes",
+    "subject": "PanelRight",
+    "detail": "MousePointer2",
+    "alt": "A sidebar layout and a pointer on a planning pad"
+  },
+  "subreddit-seo": {
+    "scene": "orbit",
+    "subject": "Globe",
+    "detail": "Search",
+    "alt": "A globe and a magnifying glass connected in orbit"
+  },
+  "reddit-search-discovery": {
+    "scene": "window",
+    "subject": "Search",
+    "detail": "Hash",
+    "alt": "A magnifying glass and a topic marker in a search window"
+  },
+  "crosspost-on-reddit": {
+    "scene": "cards",
+    "subject": "Repeat2",
+    "detail": "Send",
+    "alt": "Repost arrows and a paper plane over stacked discussions"
+  },
+  "subreddit-partnerships": {
+    "scene": "orbit",
+    "subject": "Handshake",
+    "detail": "Link2",
+    "alt": "A handshake and a link between two communities"
+  },
+  "newsletter-to-subreddit": {
+    "scene": "rays",
+    "subject": "Newspaper",
+    "detail": "Mail",
+    "alt": "A newspaper and envelope announcing a discussion"
+  },
+  "discord-to-reddit": {
+    "scene": "chat",
+    "subject": "MessagesSquare",
+    "detail": "Archive",
+    "alt": "Speech bubbles and an archive box for a saved conversation"
+  },
+  "host-reddit-ama": {
+    "scene": "rays",
+    "subject": "MicVocal",
+    "detail": "MessageCircleQuestionMark",
+    "alt": "A microphone and a question bubble at a community interview"
+  },
+  "grow-local-subreddit": {
+    "scene": "map",
+    "subject": "MapPinned",
+    "detail": "Building2",
+    "alt": "A city landmark and location marker on a neighborhood route"
+  },
+  "open-source-subreddit": {
+    "scene": "window",
+    "subject": "CodeXml",
+    "detail": "GitBranch",
+    "alt": "Code brackets and a software branch in a project window"
+  },
+  "brand-subreddit": {
+    "scene": "seal",
+    "subject": "Store",
+    "detail": "BadgeCheck",
+    "alt": "A storefront and verification badge for an official group"
+  },
+  "subreddit-content-calendar": {
+    "scene": "notes",
+    "subject": "CalendarDays",
+    "detail": "Pencil",
+    "alt": "A monthly calendar and pencil on a planning pad"
+  },
+  "subreddit-posting-frequency": {
+    "scene": "chart",
+    "subject": "CalendarClock",
+    "detail": "Gauge",
+    "alt": "A calendar and a gauge showing posting frequency"
+  },
+  "best-time-to-post": {
+    "scene": "orbit",
+    "subject": "Clock3",
+    "detail": "Sunrise",
+    "alt": "A clock and a sunrise representing posting times"
+  },
+  "reddit-post-titles": {
+    "scene": "window",
+    "subject": "Type",
+    "detail": "PenTool",
+    "alt": "Typography and a pen nib inside a title editor"
+  },
+  "recurring-reddit-posts": {
+    "scene": "cards",
+    "subject": "CalendarSync",
+    "detail": "Repeat",
+    "alt": "A repeating calendar and circular arrows on scheduled posts"
+  },
+  "reddit-poll-ideas": {
+    "scene": "chart",
+    "subject": "ListChecks",
+    "detail": "ChartPie",
+    "alt": "A checklist and pie chart representing a community poll"
+  },
+  "subreddit-challenge": {
+    "scene": "garden",
+    "subject": "Trophy",
+    "detail": "FlagTriangleRight",
+    "alt": "A trophy and finish flag over rolling hills"
+  },
+  "reddit-megathreads": {
+    "scene": "chat",
+    "subject": "ListTree",
+    "detail": "MessagesSquare",
+    "alt": "A thread diagram connected to a pair of conversations"
+  },
+  "reddit-photo-prompts": {
+    "scene": "rays",
+    "subject": "Camera",
+    "detail": "Sun",
+    "alt": "A camera and sun illustrating an outdoor photo prompt"
+  },
+  "member-led-content": {
+    "scene": "notes",
+    "subject": "NotebookPen",
+    "detail": "UserRound",
+    "alt": "A writer’s notebook beside a contributor profile"
+  },
+  "first-comment": {
+    "scene": "chat",
+    "subject": "MessageCirclePlus",
+    "detail": "CornerDownRight",
+    "alt": "A new comment bubble and a reply arrow"
+  },
+  "revive-a-subreddit": {
+    "scene": "garden",
+    "subject": "HeartPulse",
+    "detail": "Sprout",
+    "alt": "A pulse and sprout illustrating a returning community"
+  },
+  "subreddit-retention": {
+    "scene": "orbit",
+    "subject": "RefreshCw",
+    "detail": "Heart",
+    "alt": "Circular arrows and a heart for member retention"
+  },
+  "repeat-questions": {
+    "scene": "cards",
+    "subject": "MessageCircleQuestionMark",
+    "detail": "BookMarked",
+    "alt": "A question bubble and bookmarked answer on overlapping posts"
+  },
+  "reddit-user-flair": {
+    "scene": "seal",
+    "subject": "Badge",
+    "detail": "UserRoundCheck",
+    "alt": "A badge and a member profile with a check mark"
+  },
+  "subreddit-rules": {
+    "scene": "notes",
+    "subject": "ScrollText",
+    "detail": "CheckCheck",
+    "alt": "A scroll and approval marks on a rules worksheet"
+  },
+  "self-promotion-rules": {
+    "scene": "seal",
+    "subject": "Scale",
+    "detail": "Megaphone",
+    "alt": "A balance scale and a megaphone representing a promotion policy"
+  },
+  "recruit-reddit-moderators": {
+    "scene": "map",
+    "subject": "UserRoundSearch",
+    "detail": "Shield",
+    "alt": "A member search and shield on a recruitment path"
+  },
+  "train-reddit-moderators": {
+    "scene": "cards",
+    "subject": "GraduationCap",
+    "detail": "ClipboardCheck",
+    "alt": "A graduation cap and checklist on moderator training cards"
+  },
+  "reddit-post-guidance": {
+    "scene": "window",
+    "subject": "ListFilter",
+    "detail": "FileQuestionMark",
+    "alt": "A filter and question sheet in the Reddit posting window"
+  },
+  "subreddit-audit": {
+    "scene": "notes",
+    "subject": "ClipboardList",
+    "detail": "Search",
+    "alt": "An audit checklist beside a magnifying glass"
+  },
+  "subreddit-response-time": {
+    "scene": "chart",
+    "subject": "Timer",
+    "detail": "MessageCircle",
+    "alt": "A stopwatch and a comment bubble measuring time to reply"
+  },
+  "reddit-post-insights": {
+    "scene": "window",
+    "subject": "ChartColumn",
+    "detail": "Eye",
+    "alt": "A bar chart and viewing eye inside a post insights panel"
+  },
+  "subreddit-churn": {
+    "scene": "chart",
+    "subject": "UserRoundMinus",
+    "detail": "ChartSpline",
+    "alt": "A departing member and a line chart tracking membership"
+  },
+  "subreddit-growth-stalled": {
+    "scene": "orbit",
+    "subject": "ChartLine",
+    "detail": "CircleHelp",
+    "alt": "A trend line and question mark inside an orbit"
+  },
+  "viral-reddit-post": {
+    "scene": "rays",
+    "subject": "Rocket",
+    "detail": "TrendingUp",
+    "alt": "A rocket and rising arrow representing a surge in traffic"
+  },
+  "seasonal-subreddit-growth": {
+    "scene": "garden",
+    "subject": "CloudSun",
+    "detail": "CalendarRange",
+    "alt": "A sun behind a cloud and a seasonal calendar over hills"
+  },
+  "subreddit-feedback": {
+    "scene": "chat",
+    "subject": "ClipboardPen",
+    "detail": "MessagesSquare",
+    "alt": "A feedback form and conversation bubbles"
+  },
+  "test-reddit-content": {
+    "scene": "orbit",
+    "subject": "FlaskConical",
+    "detail": "ChartColumnBig",
+    "alt": "A laboratory flask and comparison chart"
+  },
+  "subreddit-report-template": {
+    "scene": "notes",
+    "subject": "FileChartColumn",
+    "detail": "CalendarCheck",
+    "alt": "A chart report and checked calendar on a spiral pad"
+  }
+}

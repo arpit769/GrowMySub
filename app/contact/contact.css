@@ -1,0 +1,52 @@
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  align-items: center;
+  min-height: calc(100svh - var(--header) - 216px);
+  padding-block: clamp(80px, 8vw, 128px);
+}
+.contact h1 { font-size: clamp(56px, 5.2vw, 76px); letter-spacing: -.058em; line-height: 1.04; }
+.contact h1 span { color: var(--orange); display: block; }
+.contact-intro p { margin-block: 24px; max-width: 448px; font-size: clamp(18px, 1.45vw, 20px); }
+.contact address { min-width: 0; font-style: normal; }
+.channels { border-radius: 20px; background: var(--panel); border: 1px solid var(--line); box-shadow: var(--lift); }
+.channels li + li { border-top: 1px solid var(--line); }
+.channels li:first-child a { border-radius: 20px 20px 0 0; }
+.channels li:last-child a { border-radius: 0 0 20px 20px; }
+.channels a {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  padding: 32px;
+  gap: 20px;
+  transition: background-color var(--ease), color var(--ease);
+}
+.channels a:hover,.channels a:focus-visible { background: var(--page); color: var(--accent); }
+.channels a > svg { color: var(--muted); transition: transform var(--ease); }
+.channels a:hover > svg,.channels a:focus-visible > svg { color: var(--accent); transform: translate(2px,-2px); }
+.channels strong { font-size: 20px; letter-spacing: -.025em; }
+.channels strong + span { display: block; margin-top: 4px; color: var(--text); overflow-wrap: anywhere; }
+.channel-icon { width: 48px; height: 48px; display: grid; place-items: center; color: var(--accent); background: var(--tint); border-radius: 12px; }
+.channel-icon svg.lucide { width: 22px; height: 22px; }
+body:has(.contact) footer { background: var(--panel); border-top: 1px solid var(--line); }
+@media (max-width: 930px) {
+  .contact.wrap { width: min(90%, 620px); grid-template-columns: 1fr; gap: 40px; padding-block: 56px; }
+  .contact-intro p { max-width: 520px; }
+  .channels a { padding: 24px; }
+}
+@media (max-width: 640px) {
+  .contact.wrap { width: calc(100% - 40px); gap: 32px; padding-block: 40px 48px; }
+  .contact h1 { font-size: clamp(40px, 11vw, 56px); }
+  .contact-intro p { font-size: 17px; margin-block: 16px; }
+  .channels a { gap: 12px; padding: 20px 16px; }
+  .channels strong { font-size: 18px; }
+  .channels strong + span { font-size: 14px; }
+  .channel-icon { width: 40px; height: 40px; }
+  .channel-icon svg.lucide { width: 18px; height: 18px; }
+}
+@media (max-width: 360px) {
+  .contact.wrap { width: calc(100% - 32px); }
+  .channels a { padding-inline: 12px; gap: 8px; }
+  .channel-icon { width: 32px; height: 36px; }
+}

@@ -1,0 +1,53 @@
+html:has(dialog[open]) { overflow: hidden; }
+dialog {
+  padding: 0; border: 0; width: min(100%, 528px); max-width: 100%;
+  height: 100dvh; max-height: 100dvh; margin: 0 0 0 auto;
+  color: var(--ink); background: var(--panel); overscroll-behavior: contain;
+  box-shadow: -12px 0 48px #12121310;
+}
+dialog::backdrop { background: #12131670; }
+@keyframes open-panel { from { opacity: 0; transform: translateX(12px); } }
+dialog[open] { animation: open-panel 200ms ease-out; }
+.dialog-inner { min-height: 100%; padding: 40px; }
+.dialog-inner .close { position: absolute; top: 28px; right: 28px; border: 1px solid var(--line); }
+.dialog-inner h2 { font-size: 36px; letter-spacing: -.05em; margin-block: 28px 16px; outline: none; }
+.form-status { font-size: 14px; color: var(--text); font-weight: 500; }
+.step-track { height: 4px; display: flex; gap: 4px; margin-top: 28px; }
+.step-track::before,.step-track::after { content: ""; flex: 1; border-radius: 4px; background: var(--orange); }
+.step-track[data-step="1"]::after { background: var(--line); }
+.dialog-inner fieldset { padding: 0; min-width: 0; border: 0; margin: 0; }
+.notice,.error,.hint { font-size: 14px; line-height: 1.5; color: var(--muted); }
+.summary { font-variant-numeric: tabular-nums; display: flex; align-items: center; gap: 8px 16px; justify-content: space-between; flex-wrap: wrap; padding: 16px 20px; background: var(--wash); border-radius: 10px; margin-top: 24px; font-size: 15px; }
+.summary strong { font-size: 17px; }
+.dialog-inner label { display: grid; gap: 8px; font-size: 14px; font-weight: 500; margin-top: 20px; }
+.dialog-inner input:not([type="checkbox"]), .dialog-inner textarea,.dialog-inner select {
+  border-radius: 8px; width: 100%; min-height: 48px; color: var(--ink); border: 1px solid var(--edge);
+  background: var(--page); padding: 12px; font-size: 16px; font-weight: 400; min-width: 0;
+}
+.dialog-inner textarea { resize: vertical; max-height: 180px; }
+.dialog-inner ::placeholder,.optional { color: var(--muted); font-weight: 400; }
+.hint { margin-top: 16px; }
+.dialog-inner .pair { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
+.dialog-inner .check { display: flex; align-items: flex-start; font-weight: 400; gap: 12px; cursor: pointer; }
+.check input { width: 16px; height: 16px; accent-color: var(--action); flex: none; margin: 2px 0; }
+.form-actions,.back { display: flex; align-items: center; gap: 8px; }
+.form-actions { margin-top: 24px; gap: 24px; }
+.form-actions .btn { flex: 1; }
+.error { margin-top: 16px; color: var(--accent); }
+.error a { text-decoration: underline; }
+.success { margin-top: 64px; }
+.success > svg.lucide { width: 40px; height: 40px; color: var(--accent); }
+.success .ref { margin: 16px 0 24px; font-weight: 600; }
+@media (max-width: 550px) {
+  .dialog-inner { padding: 28px 20px 32px; }
+  .dialog-inner h2 { font-size: 30px; }
+  .dialog-inner .pair { gap: 8px; }
+  .dialog-inner label { margin-top: 16px; }
+  .form-actions { gap: 12px; }
+  .dialog-inner .close { top: 16px; right: 16px; }
+}
+@media (max-width: 365px) {
+  .dialog-inner .pair { display: block; }
+  .dialog-inner label { font-size: 13px; }
+  .form-actions .btn { font-size: 14px; }
+}
