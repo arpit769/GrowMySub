@@ -15,6 +15,20 @@ try {
   assert.match(rules,/User-Agent: \*\s+Allow: \/\s+Disallow: \/api\//i);
   assert.deepEqual(rules.match(/^Disallow: .+$/gmi),["Disallow: /api/"]);
 
+  const iconRequest = {headers: {"User-Agent": "Googlebot-Image/1.0"}, maxRedirects: 0};
+  const png = await page.request.get(base + "/favicon.png", iconRequest);
+  assert.equal(png.status(), 200);
+  assert.match(png.headers()["content-type"], /^image\/png/);
+  const logo = await png.body();
+  assert.deepEqual([logo.readUInt32BE(16), logo.readUInt32BE(20)], [192, 192]);
+  const ico = await page.request.get(base + "/favicon.ico", iconRequest);
+  assert.equal(ico.status(), 200);
+  assert.match(ico.headers()["content-type"], /^image\/(x-icon|vnd\.microsoft\.icon)/);
+  const directory = await ico.body();
+  assert.equal(directory.readUInt16LE(2), 1);
+  const sizes = Array.from({length: directory.readUInt16LE(4)}, (_, i) => directory[6 + 16 * i]);
+  assert.deepEqual(sizes, [16, 32, 48, 96, 192]);
+
   const xml = await page.request.get(base + "/sitemap.xml");
   assert.equal(xml.status(),200);
   assert.match(xml.headers()["content-type"], /xml/);
@@ -48,6 +62,7 @@ try {
       description: document.querySelector('meta[name="description"]')?.content,
       robots: [...document.querySelectorAll('meta[name="robots"]')].map(m=>m.content),
       canonical: [...document.querySelectorAll('link[rel="canonical"]')].map(a=>a.href),
+      icons: [...document.head.querySelectorAll('link[rel~="icon"]')].map(link=>link.href),
       og: document.querySelector('meta[property="og:url"]')?.content,
       image: document.querySelector('meta[property="og:image"]')?.content,
       headings: [...document.querySelectorAll("h1")].map(h=>h.textContent),
@@ -58,6 +73,8 @@ try {
     ids.set(path,new Set(info.ids));
     assert.equal(info.headings.length,1,path);
     assert.deepEqual(info.canonical,[url]);
+    assert.ok(info.icons.includes(base + "/favicon.png"), path);
+    assert.ok(info.icons.includes(base + "/favicon.ico"), path);
     assert.equal(new URL(info.og).href,url);
     assert.equal(info.robots.length,1);
     assert.doesNotMatch(info.robots[0],/noindex|nofollow|nosnippet/);
